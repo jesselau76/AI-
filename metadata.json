@@ -1,0 +1,5 @@
+{
+  "name": "AI 九宫格目标生成器",
+  "description": "输入一个长期目标，AI 会为您生成一个类似大谷翔平的 9x9 曼陀罗图，将大目标拆解为 8 个关键领域和 64 个具体行动，并支持导出为 HTML 和 JPG 图片。",
+  "requestFramePermissions": []
+}
